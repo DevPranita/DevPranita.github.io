@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Pranita Gaikwad — Senior Fullstack Developer · Laravel · Python · FastAPI</title>
 <meta name="description" content="Pranita Gaikwad — Senior Fullstack Developer with 6 years of experience building scalable, secure, high-performance APIs and platforms in Laravel, PHP, Python and FastAPI. 99.9% uptime, 30–40% faster APIs." />
-<meta name="theme-color" content="#0A1F44" />
+<meta name="theme-color" content="#173A33" />
 <link rel="shortcut icon" href="favicon.ico"/>
 <meta property="og:title" content="Pranita Gaikwad — Senior Fullstack Developer" />
 <meta property="og:description" content="6 years building scalable APIs, secure multi-tenant platforms, and high-performance systems in Laravel, PHP, Python & FastAPI." />
@@ -13,643 +13,638 @@
 <meta property="og:url" content="https://devpranita.github.io/" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 /* ============================================================
-   TOKENS — "Enterprise IT Professional"
-   corporate navy · crisp white · systems blue
+   TOKENS — "Executive Profile"
+   slate sidebar · clean canvas · indigo signal
 ============================================================ */
 :root{
-  --navy:#0A1F44;
-  --navy-2:#0E2A5C;
-  --navy-3:#123572;
-  --blue:#2563EB;
-  --blue-soft:#3B82F6;
-  --blue-tint:#EFF4FF;
-  --blue-line:#D7E3F8;
+  --side:#173A33;
+  --side-2:#1E463E;
+  --side-line:rgba(255,255,255,.10);
+  --side-text:#C5D3CB;
 
-  --bg:#F7F9FC;
-  --white:#FFFFFF;
-  --ink:#0F1E38;
-  --body:#3D4C66;
-  --muted:#64748B;
-  --faint:#94A3B8;
-  --line:#E4E9F2;
-  --line-strong:#CBD5E4;
+  --bg:#F6F2EA;
+  --card:#FFFDF8;
+  --ink:#1B2A26;
+  --body:#45504B;
+  --muted:#6F756F;
+  --faint:#A39C8F;
+  --line:#E7E0D3;
+  --line-2:#D8CFBE;
 
-  --ok:#16A34A;
-  --ok-tint:#EAF7EF;
+  --accent:#B5552F;
+  --accent-2:#C98A4B;
+  --accent-soft:#F7E8DE;
+  --accent-line:#EBCDBB;
+  --ok:#2F7A5B;
+  --gold:#8A5A12;
+  --gold-soft:#F8EDD8;
+  --gold-line:#E6CC97;
 
-  --grad-navy:linear-gradient(135deg,#0A1F44 0%,#123572 60%,#1B4A9E 100%);
-  --grad-blue:linear-gradient(120deg,#2563EB,#3B82F6);
+  --grad:linear-gradient(135deg,#B5552F 0%,#C98A4B 100%);
 
-  --sans:'IBM Plex Sans',system-ui,-apple-system,sans-serif;
-  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  --sans:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,Menlo,monospace;
 
-  --r:10px; --r-lg:14px;
-  --shadow-sm:0 1px 3px rgba(15,30,56,.07);
-  --shadow-md:0 10px 30px -12px rgba(15,30,56,.16);
-  --shadow-lg:0 24px 55px -20px rgba(10,31,68,.35);
-  --container:1120px;
+  --side-w:360px;
+  --r:12px; --r-lg:16px;
+  --sh-sm:0 1px 2px rgba(27,42,38,.05);
+  --sh:0 1px 2px rgba(27,42,38,.04),0 14px 34px -18px rgba(27,42,38,.25);
 }
 
 /* ============================================================
    BASE
 ============================================================ */
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{
-  font-family:var(--sans);
-  background:var(--bg);
-  color:var(--body);
-  font-size:16px;line-height:1.7;
-  -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
-}
-::selection{background:rgba(37,99,235,.2)}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--sans);background:var(--bg);color:var(--body);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:rgba(181,85,47,.18)}
 a{color:inherit;text-decoration:none}
-.container{max-width:var(--container);margin:0 auto;padding:0 24px}
-section{padding:96px 0;scroll-margin-top:84px}
-:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:4px}
-
-h1,h2,h3{color:var(--ink);font-weight:700;letter-spacing:-0.018em;line-height:1.18}
-h2{font-size:clamp(1.7rem,3.2vw,2.35rem);margin-bottom:12px}
-h3{font-size:1.04rem;font-weight:600}
-.mono{font-family:var(--mono)}
-.blue-text{color:var(--blue)}
-
-.kicker{
-  display:inline-flex;align-items:center;gap:10px;
-  font-family:var(--mono);font-size:.76rem;font-weight:500;letter-spacing:.16em;
-  text-transform:uppercase;color:var(--blue);margin-bottom:14px;
-}
-.kicker::before{content:"";width:26px;height:2px;background:var(--blue);border-radius:2px}
-.section-sub{color:var(--muted);max-width:640px;margin-bottom:48px;font-size:1.01rem}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{color:var(--ink);letter-spacing:-.025em;line-height:1.15}
+h2{font-size:clamp(1.6rem,2.8vw,2.15rem);font-weight:800;margin-bottom:10px}
+h3{font-size:1.05rem;font-weight:700;letter-spacing:-.01em}
+strong{color:var(--ink);font-weight:700}
 
 /* ============================================================
-   NAV
+   LAYOUT
 ============================================================ */
-.nav{
-  position:fixed;top:0;left:0;right:0;z-index:100;
-  background:rgba(255,255,255,0);
-  border-bottom:1px solid transparent;
-  transition:background .3s,border-color .3s,box-shadow .3s;
+.shell{display:block}
+@media(min-width:1100px){
+  .sidebar{position:fixed;top:0;left:0;bottom:0;width:var(--side-w);overflow-y:auto}
+  .content{margin-left:var(--side-w)}
 }
-.nav.scrolled{
-  background:rgba(255,255,255,.92);
-  backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
-  border-bottom-color:var(--line);
-  box-shadow:var(--shadow-sm);
-}
-.nav.on-navy:not(.scrolled) .nav-links a{color:rgba(255,255,255,.75)}
-.nav.on-navy:not(.scrolled) .nav-links a:hover{color:#fff}
-.nav.on-navy:not(.scrolled) .brand{color:#fff}
-.nav.on-navy:not(.scrolled) .nav-toggle span{background:#fff}
-.nav-inner{
-  max-width:var(--container);margin:0 auto;padding:15px 24px;
-  display:flex;align-items:center;justify-content:space-between;gap:16px;
-}
-.brand{display:flex;align-items:center;gap:11px;font-weight:700;color:var(--ink);font-size:1rem;transition:color .3s}
-.brand-mark{
-  width:36px;height:36px;border-radius:9px;flex:none;
-  background:var(--grad-blue);color:#fff;display:grid;place-items:center;
-  font-family:var(--mono);font-weight:500;font-size:.82rem;
-  box-shadow:0 4px 12px -4px rgba(37,99,235,.5);
-}
-.nav-links{display:flex;align-items:center;gap:26px}
-.nav-links a{
-  font-size:.88rem;font-weight:500;color:var(--muted);
-  transition:color .2s;padding:4px 0;border-bottom:2px solid transparent;
-}
-.nav-links a:hover{color:var(--ink)}
-.nav-links a.active{color:var(--blue);border-bottom-color:var(--blue)}
-.nav-hire{
-  font-size:.86rem;font-weight:600;color:#fff !important;
-  background:var(--grad-blue);padding:9px 18px;border-radius:8px;
-  border-bottom:none !important;
-  transition:transform .18s,box-shadow .25s;
-  box-shadow:0 6px 16px -6px rgba(37,99,235,.55);
-}
-.nav-hire:hover{transform:translateY(-1px);box-shadow:0 10px 22px -6px rgba(37,99,235,.65)}
+.wrap{max-width:960px;margin:0 auto;padding:0 48px}
+@media(max-width:700px){.wrap{padding:0 20px}}
+section{padding:72px 0;scroll-margin-top:24px;border-top:1px solid var(--line)}
+section:first-child{border-top:none}
 
-.nav-toggle{
-  display:none;background:none;border:1px solid var(--line-strong);
-  border-radius:8px;padding:9px 10px;cursor:pointer;
+/* ============================================================
+   SIDEBAR (profile)
+============================================================ */
+.sidebar{
+  background:var(--side);color:var(--side-text);z-index:50;
+  scrollbar-width:thin;scrollbar-color:#2C5A50 transparent;
 }
-.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:transform .25s,opacity .2s,background .3s}
+.sidebar::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(420px 300px at 100% 0%,rgba(201,138,75,.22),transparent 70%),
+    radial-gradient(360px 280px at 0% 100%,rgba(181,85,47,.18),transparent 70%);
+}
+.side-inner{position:relative;padding:40px 32px 32px;display:flex;flex-direction:column;min-height:100%}
+.pc-avatar{
+  width:76px;height:76px;border-radius:20px;background:var(--grad);color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:1.55rem;letter-spacing:.02em;
+  box-shadow:0 12px 30px -10px rgba(201,138,75,.7);margin-bottom:20px;
+}
+.pc-name{font-size:1.6rem;font-weight:800;color:#fff;letter-spacing:-.02em;line-height:1.2}
+.pc-role{font-size:.92rem;font-weight:600;color:#EBCFA9;margin-top:4px}
+.pc-loc{font-size:.8rem;color:#9DB3A9;margin-top:8px;line-height:1.5}
+.avail{
+  display:inline-flex;align-items:center;gap:8px;margin-top:16px;
+  font-size:.76rem;font-weight:600;color:#9BE3BE;
+  background:rgba(18,183,106,.12);border:1px solid rgba(108,233,166,.25);padding:6px 12px;border-radius:99px;
+}
+.avail .dot{width:7px;height:7px;border-radius:50%;background:#32D583;animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(50,213,131,.5)}70%{box-shadow:0 0 0 8px rgba(50,213,131,0)}100%{box-shadow:0 0 0 0 rgba(50,213,131,0)}}
+
+.pc-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:24px 0 20px}
+.pc-stat{background:var(--side-2);border:1px solid var(--side-line);border-radius:12px;padding:12px 6px;text-align:center}
+.pc-stat .v{font-weight:800;color:#fff;font-size:1.1rem;letter-spacing:-.01em}
+.pc-stat .k{font-size:.62rem;color:#8FA89E;text-transform:uppercase;letter-spacing:.08em;font-weight:600}
+
+.pc-checks{list-style:none;display:grid;gap:9px;padding:18px 0;border-top:1px solid var(--side-line);border-bottom:1px solid var(--side-line)}
+.pc-checks li{display:flex;gap:10px;align-items:flex-start;font-size:.83rem;line-height:1.5;color:#D3DFD8}
+.pc-checks li::before{
+  content:"";flex:none;width:16px;height:16px;border-radius:50%;margin-top:2px;
+  background:rgba(201,138,75,.22) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4.5 8.2l2.2 2.2 4.8-4.8' fill='none' stroke='%23EBCFA9' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat;
+}
+
+.side-nav{display:none;flex-direction:column;gap:2px;margin:22px 0}
+@media(min-width:1100px){.side-nav{display:flex}}
+.side-nav a{
+  display:flex;align-items:center;gap:12px;padding:9px 12px;border-radius:10px;
+  font-size:.9rem;font-weight:600;color:#A9BDB4;transition:background .2s,color .2s;
+}
+.side-nav a .n{font-family:var(--mono);font-size:.7rem;color:#6E8E84;width:20px;transition:color .2s}
+.side-nav a::after{content:"";margin-left:auto;width:0;height:2px;background:var(--grad);border-radius:2px;transition:width .25s}
+.side-nav a:hover{color:#fff;background:rgba(255,255,255,.04)}
+.side-nav a.active{color:#fff;background:rgba(255,255,255,.06)}
+.side-nav a.active .n{color:#E3B985}
+.side-nav a.active::after{width:22px}
+
+.pc-foot{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:auto;padding-top:20px}
+.pc-foot a{
+  text-align:center;font-size:.82rem;font-weight:700;padding:10px 6px;border-radius:10px;
+  border:1px solid rgba(255,255,255,.14);color:#EEF3EF;transition:background .2s,border-color .2s,transform .15s;
+}
+.pc-foot a:hover{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.3);transform:translateY(-1px)}
+.pc-foot .primary{background:var(--grad);border-color:transparent;color:#fff}
+.pc-foot .primary:hover{background:var(--grad)}
+.side-hire{
+  display:block;text-align:center;margin-top:10px;font-size:.88rem;font-weight:700;color:var(--ink);
+  background:#fff;border-radius:10px;padding:11px;transition:transform .15s,box-shadow .2s;
+}
+.side-hire:hover{transform:translateY(-1px);box-shadow:0 10px 24px -10px rgba(0,0,0,.6)}
+
+
+/* desktop sidebar: compact so it fits a laptop screen */
+.pc-head{display:flex;align-items:center;gap:14px}
+.pc-head .pc-avatar{margin-bottom:0;flex:none}
+@media(min-width:1100px){
+  .side-inner{padding:28px 28px 24px}
+  .pc-avatar{width:58px;height:58px;border-radius:16px;font-size:1.2rem}
+  .pc-name{font-size:1.3rem}
+  .pc-role{font-size:.84rem}
+  .pc-loc{margin-top:12px}
+  .avail{margin-top:12px}
+  .pc-stats{margin:16px 0 14px}
+  .pc-stat{padding:9px 4px}
+  .pc-checks{gap:6px;padding:14px 0}
+  .pc-checks li{font-size:.8rem}
+  .side-nav{margin:12px 0}
+  .side-nav a{padding:6px 12px;font-size:.88rem}
+  .pc-foot{padding-top:12px}
+  .pc-foot a{padding:9px 6px}
+  .side-hire{padding:9px;margin-top:8px}
+}
+@media(min-width:1100px) and (max-height:800px){
+  .pc-loc{display:none}
+  .side-inner{padding-top:22px;padding-bottom:18px}
+  .side-nav{margin:8px 0}
+  .side-nav a{padding:4px 12px}
+}
+
+/* ============================================================
+   MOBILE TOP BAR
+============================================================ */
+.topbar{
+  position:sticky;top:0;z-index:80;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  background:rgba(23,58,51,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+  padding:12px 20px;border-bottom:1px solid var(--side-line);
+}
+@media(min-width:1100px){.topbar{display:none}}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:.98rem}
+.brand-mark{width:34px;height:34px;border-radius:10px;background:var(--grad);display:grid;place-items:center;font-weight:800;font-size:.78rem;color:#fff}
+.nav-toggle{width:42px;height:42px;border-radius:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);cursor:pointer}
+.nav-toggle span{display:block;width:18px;height:2px;background:#fff;margin:4px auto;border-radius:2px;transition:transform .25s,opacity .2s}
 .nav-toggle.open span:nth-child(1){transform:translateY(6px) rotate(45deg)}
 .nav-toggle.open span:nth-child(2){opacity:0}
 .nav-toggle.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-
-@media(max-width:860px){
-  .nav-toggle{display:block}
-  .nav-links{
-    position:fixed;top:67px;left:0;right:0;
-    flex-direction:column;align-items:flex-start;gap:0;
-    background:#fff;border-bottom:1px solid var(--line);
-    box-shadow:var(--shadow-md);
-    padding:8px 24px 20px;
-    transform:translateY(-12px);opacity:0;pointer-events:none;
-    transition:transform .25s,opacity .25s;
-  }
-  .nav-links.open{transform:translateY(0);opacity:1;pointer-events:auto}
-  .nav-links a{padding:13px 0;font-size:.98rem;width:100%;color:var(--body) !important;border-bottom:none}
-  .nav-hire{margin-top:12px;color:#fff !important}
+.nav-links{
+  position:absolute;top:100%;left:0;right:0;display:flex;flex-direction:column;
+  background:var(--side);border-bottom:1px solid var(--side-line);padding:8px 20px 20px;
+  box-shadow:0 20px 40px -20px rgba(0,0,0,.6);
+  transform:translateY(-8px);opacity:0;pointer-events:none;transition:transform .22s,opacity .22s;
+}
+.nav-links.open{transform:none;opacity:1;pointer-events:auto}
+.nav-links a{padding:13px 4px;font-weight:600;color:#D3DFD8;border-bottom:1px solid var(--side-line)}
+.nav-links a.active{color:#fff}
+.nav-links a.nav-hire{margin-top:14px;border:none;text-align:center;border-radius:10px;background:var(--grad);color:#fff}
+/* sidebar on mobile = profile block, not fixed */
+@media(max-width:1099px){
+  .sidebar{position:relative}
+  .side-inner{padding:32px 20px 28px;max-width:960px;margin:0 auto}
+  .side-grid{display:grid;gap:22px}
+  .pc-foot{margin-top:4px}
+}
+@media(min-width:700px) and (max-width:1099px){
+  .side-inner{padding:40px 48px 36px}
+  .side-grid{grid-template-columns:1.1fr 1fr;gap:12px 40px;align-items:start}
+  .pc-checks{border-top:none;padding-top:0}
 }
 
 /* ============================================================
-   HERO — navy band
+   HERO
 ============================================================ */
-.hero{
-  background:var(--grad-navy);
-  color:#C7D5EE;
-  padding:172px 0 96px;
-  position:relative;overflow:hidden;
-}
-/* blueprint grid */
+.hero{padding:96px 0 64px;border-top:none;position:relative}
 .hero::before{
-  content:"";position:absolute;inset:0;
-  background-image:
-    linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
-  background-size:44px 44px;
-  mask-image:radial-gradient(ellipse 80% 80% at 70% 20%, #000 20%, transparent 75%);
-  -webkit-mask-image:radial-gradient(ellipse 80% 80% at 70% 20%, #000 20%, transparent 75%);
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:48px 48px;
+  mask-image:radial-gradient(ellipse 70% 80% at 80% 0%,#000 10%,transparent 70%);
+  -webkit-mask-image:radial-gradient(ellipse 70% 80% at 80% 0%,#000 10%,transparent 70%);
+  opacity:.8;
 }
-.hero::after{
-  content:"";position:absolute;right:-140px;top:-140px;width:460px;height:460px;border-radius:50%;
-  background:radial-gradient(circle, rgba(59,130,246,.25), transparent 65%);
+.hero .wrap{position:relative}
+@media(max-width:1099px){.hero{padding:64px 0 48px}}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:.74rem;font-weight:500;
+  color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-line);
+  padding:6px 12px;border-radius:99px;margin-bottom:24px;
 }
-.hero .container{position:relative;z-index:1}
-.hero-grid{display:grid;gap:52px;grid-template-columns:1fr;align-items:center}
-@media(min-width:960px){.hero-grid{grid-template-columns:1.1fr .9fr}}
-
-.avail{
-  display:inline-flex;align-items:center;gap:9px;
-  font-size:.82rem;font-weight:600;color:#7EE2A8;
-  background:rgba(22,163,74,.16);border:1px solid rgba(126,226,168,.35);
-  padding:7px 15px;border-radius:99px;margin-bottom:24px;
+.hero h1{font-size:clamp(2.2rem,5vw,3.75rem);font-weight:800;letter-spacing:-.035em;line-height:1.06;margin-bottom:22px;max-width:780px}
+.hero h1 .hl{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-lede{font-size:clamp(1.04rem,1.5vw,1.15rem);max-width:680px;margin-bottom:30px;color:var(--body)}
+.hero-points{list-style:none;display:grid;gap:10px;margin-bottom:34px}
+@media(min-width:900px){.hero-points{grid-template-columns:repeat(3,1fr);gap:14px}}
+.hero-points li{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;
+  font-size:.9rem;font-weight:600;color:var(--ink);line-height:1.5;box-shadow:var(--sh-sm);
+  position:relative;padding-left:48px;
 }
-.avail .dot{width:7px;height:7px;border-radius:50%;background:#4ADE80;animation:pulse 2.2s infinite}
-@keyframes pulse{
-  0%{box-shadow:0 0 0 0 rgba(74,222,128,.5)}
-  70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}
-  100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}
-}
-.hero h1{color:#fff;font-size:clamp(2.2rem,4.8vw,3.4rem);margin-bottom:18px}
-.hero h1 .hl{
-  background:linear-gradient(120deg,#8AB4FF,#5EE7D4);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-}
-.hero-lede{max-width:560px;font-size:1.05rem;margin-bottom:28px;color:#B9C9E6}
-.hero-lede strong{color:#fff;font-weight:600}
-.hero-points{list-style:none;margin-bottom:36px;display:grid;gap:9px}
-.hero-points li{display:flex;gap:11px;align-items:flex-start;font-size:.95rem;color:#C7D5EE}
 .hero-points li::before{
-  content:"✓";flex:none;width:20px;height:20px;border-radius:6px;margin-top:2px;
-  background:rgba(94,231,212,.15);color:#5EE7D4;
-  display:grid;place-items:center;font-size:.72rem;font-weight:700;
+  content:"";position:absolute;left:16px;top:17px;width:20px;height:20px;border-radius:6px;
+  background:var(--grad) ;
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='6'/%3E%3C/svg%3E");
 }
-.hero-cta{display:flex;flex-wrap:wrap;gap:13px}
+.hero-points li::after{
+  content:"✓";position:absolute;left:16px;top:17px;width:20px;height:20px;display:grid;place-items:center;
+  color:#fff;font-size:.7rem;font-weight:800;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
 .btn{
-  display:inline-flex;align-items:center;gap:9px;
-  font-weight:600;font-size:.93rem;padding:13px 24px;border-radius:9px;cursor:pointer;
-  border:1px solid rgba(255,255,255,.28);color:#fff;background:rgba(255,255,255,.06);
-  transition:transform .18s,background .2s,border-color .2s,box-shadow .25s;
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  font-weight:700;font-size:.94rem;padding:13px 22px;border-radius:10px;cursor:pointer;
+  border:1px solid var(--line-2);background:var(--card);color:var(--ink);
+  transition:transform .15s,box-shadow .2s,border-color .2s,color .2s;max-width:100%;overflow-wrap:anywhere;text-align:center;
 }
-.btn:hover{transform:translateY(-2px);background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.45)}
-.btn-solid{
-  background:#fff;border:none;color:var(--navy);
-  box-shadow:0 14px 32px -12px rgba(0,0,0,.45);
-}
-.btn-solid:hover{background:#fff;color:var(--navy);box-shadow:0 20px 40px -12px rgba(0,0,0,.5)}
+.btn:hover{transform:translateY(-2px);border-color:var(--accent);color:var(--accent);box-shadow:var(--sh)}
+.btn-solid{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn-solid:hover{color:#fff;background:var(--accent);border-color:var(--accent)}
+.btn .arr{transition:transform .15s}
+.btn:hover .arr{transform:translateX(3px)}
 
-/* light-context buttons */
-.btn-light{border-color:var(--line-strong);color:var(--ink);background:var(--white)}
-.btn-light:hover{border-color:var(--blue);color:var(--blue);background:var(--white)}
-.btn-blue{background:var(--grad-blue);border:none;color:#fff;box-shadow:0 12px 28px -10px rgba(37,99,235,.55)}
-.btn-blue:hover{background:var(--grad-blue);color:#fff;box-shadow:0 18px 36px -10px rgba(37,99,235,.65)}
-
-/* ---------- SIGNATURE: enterprise profile card ---------- */
-.profile-card{
-  background:#fff;border-radius:16px;box-shadow:var(--shadow-lg);
-  overflow:hidden;color:var(--body);
-  max-width:420px;margin-left:auto;
-}
-@media(max-width:959px){.profile-card{margin-left:0}}
-.pc-band{height:64px;background:var(--grad-blue);position:relative}
-.pc-band::after{
-  content:"";position:absolute;inset:0;
-  background-image:linear-gradient(rgba(255,255,255,.14) 1px, transparent 1px),linear-gradient(90deg, rgba(255,255,255,.14) 1px, transparent 1px);
-  background-size:22px 22px;
-}
-.pc-body{padding:0 26px 24px}
-.pc-avatar{
-  width:74px;height:74px;border-radius:16px;margin-top:-37px;position:relative;
-  background:var(--navy);color:#fff;border:4px solid #fff;
-  display:grid;place-items:center;font-weight:700;font-size:1.5rem;letter-spacing:.02em;
-  box-shadow:var(--shadow-md);
-}
-.pc-name{font-size:1.22rem;font-weight:700;color:var(--ink);margin-top:12px}
-.pc-role{font-size:.9rem;color:var(--blue);font-weight:600;margin-bottom:2px}
-.pc-loc{font-size:.82rem;color:var(--faint);margin-bottom:16px}
-.pc-stats{
-  display:grid;grid-template-columns:repeat(3,1fr);
-  border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:16px;
-}
-.pc-stat{padding:12px 8px;text-align:center;background:var(--bg)}
-.pc-stat + .pc-stat{border-left:1px solid var(--line)}
-.pc-stat .v{font-weight:700;color:var(--ink);font-size:1.05rem}
-.pc-stat .k{font-size:.66rem;color:var(--faint);letter-spacing:.05em;text-transform:uppercase}
-.pc-checks{list-style:none;display:grid;gap:8px;margin-bottom:18px}
-.pc-checks li{display:flex;gap:9px;align-items:center;font-size:.84rem;color:var(--body)}
-.pc-checks li::before{
-  content:"✓";flex:none;width:17px;height:17px;border-radius:50%;
-  background:var(--ok-tint);color:var(--ok);
-  display:grid;place-items:center;font-size:.62rem;font-weight:700;
-}
-.pc-foot{display:flex;gap:10px}
-.pc-foot a{
-  flex:1;text-align:center;font-size:.84rem;font-weight:600;
-  padding:10px 12px;border-radius:8px;transition:transform .15s,box-shadow .2s,background .2s,border-color .2s;
-}
-.pc-foot .primary{background:var(--grad-blue);color:#fff;box-shadow:0 8px 18px -8px rgba(37,99,235,.6)}
-.pc-foot .primary:hover{transform:translateY(-1px)}
-.pc-foot .ghost{border:1px solid var(--line-strong);color:var(--ink)}
-.pc-foot .ghost:hover{border-color:var(--blue);color:var(--blue)}
-
-/* ---------- KPI band under hero ---------- */
-.kpis{
-  background:#fff;border-bottom:1px solid var(--line);
-  box-shadow:var(--shadow-sm);
-}
-.kpis .container{
-  display:grid;grid-template-columns:repeat(2,1fr);
-}
-@media(min-width:760px){.kpis .container{grid-template-columns:repeat(4,1fr)}}
-.kpi{padding:26px 24px;display:flex;gap:14px;align-items:center;border-left:1px solid var(--line)}
-.kpi:first-child{border-left:none}
-@media(max-width:759px){
-  .kpi:nth-child(3){border-left:none}
-  .kpi:nth-child(1),.kpi:nth-child(2){border-bottom:1px solid var(--line)}
-}
-.kpi-icon{
-  flex:none;width:42px;height:42px;border-radius:10px;
-  background:var(--blue-tint);color:var(--blue);
-  display:grid;place-items:center;font-size:1.05rem;
-}
-.kpi .v{font-weight:700;color:var(--ink);font-size:1.25rem;line-height:1.2}
-.kpi .k{font-size:.78rem;color:var(--muted)}
+/* KPIs */
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;margin-top:48px;box-shadow:var(--sh-sm)}
+@media(min-width:800px){.kpis{grid-template-columns:repeat(4,1fr)}}
+.kpi{background:var(--card);padding:22px 20px}
+.kpi .v{font-size:clamp(1.25rem,2.4vw,1.6rem);font-weight:800;color:var(--ink);letter-spacing:-.02em;line-height:1.2}
+.kpi .v em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kpi .k{font-size:.78rem;color:var(--muted);font-weight:500;margin-top:4px}
 
 /* ============================================================
-   COMPETENCIES
+   SECTION HEAD
 ============================================================ */
-.comp-grid{display:grid;gap:18px;grid-template-columns:1fr}
-@media(min-width:680px){.comp-grid{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:1020px){.comp-grid{grid-template-columns:repeat(4,1fr)}}
-.card{
-  background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);
-  box-shadow:var(--shadow-sm);
-  transition:transform .22s,box-shadow .25s,border-color .25s;
-}
-.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:var(--blue-line)}
-.comp{padding:26px 26px 28px}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 32px;margin-bottom:36px}
+.kicker{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:.74rem;color:var(--accent);margin-bottom:10px;font-weight:500}
+.kicker .n{color:var(--faint)}
+.kicker::after{content:"";width:28px;height:1px;background:var(--accent-line)}
+.sec-sub{color:var(--muted);max-width:560px;font-size:.98rem}
+
+/* ============================================================
+   CARDS
+============================================================ */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--sh-sm);transition:transform .22s,box-shadow .25s,border-color .25s}
+.card:hover{transform:translateY(-3px);box-shadow:var(--sh);border-color:var(--accent-line)}
+
+/* expertise */
+.comp-grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:640px){.comp-grid{grid-template-columns:repeat(2,1fr)}}
+.comp{padding:24px 24px 26px;display:grid;grid-template-columns:auto 1fr;gap:4px 16px;align-items:start}
 .comp-icon{
-  width:46px;height:46px;border-radius:11px;margin-bottom:18px;
-  background:var(--blue-tint);color:var(--blue);border:1px solid var(--blue-line);
-  display:grid;place-items:center;font-size:1.15rem;
+  grid-row:span 2;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.1rem;
+  background:var(--accent-soft);color:var(--accent);border:1px solid var(--accent-line);
 }
-.comp h3{margin-bottom:8px}
+.comp h3{margin-top:2px}
 .comp p{font-size:.9rem;color:var(--muted)}
 
-/* ============================================================
-   SKILLS — capability matrix
-============================================================ */
-.matrix{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow-sm);overflow:hidden}
-.mx-row{
-  display:grid;gap:8px 32px;grid-template-columns:1fr;
-  padding:24px 28px;border-top:1px solid var(--line);
-}
-.mx-row:first-child{border-top:none}
-@media(min-width:760px){.mx-row{grid-template-columns:240px 1fr}}
-.mx-row:nth-child(even){background:var(--bg)}
-.mx-name{font-weight:600;color:var(--ink);font-size:.98rem}
-.mx-name span{display:block;font-size:.76rem;color:var(--faint);font-weight:400;font-family:var(--mono)}
-.mx-items{display:flex;flex-wrap:wrap;gap:8px;align-content:center}
+/* skills */
+.skills{display:grid;gap:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-sm)}
+.sk-row{display:grid;grid-template-columns:1fr;gap:10px 28px;padding:20px 24px;border-top:1px solid var(--line)}
+.sk-row:first-child{border-top:none}
+@media(min-width:760px){.sk-row{grid-template-columns:210px 1fr;align-items:center}}
+.sk-name{font-weight:700;color:var(--ink);font-size:.96rem;display:flex;align-items:center;gap:10px}
+.sk-name::before{content:"";width:8px;height:8px;border-radius:3px;background:var(--grad);flex:none}
+.sk-name small{display:block;font-family:var(--mono);font-size:.68rem;color:var(--faint);font-weight:400}
+.pills{display:flex;flex-wrap:wrap;gap:7px}
 .pill{
-  font-size:.8rem;font-weight:500;color:var(--body);
-  background:#fff;border:1px solid var(--line-strong);border-radius:99px;padding:5px 14px;
-  transition:border-color .2s,color .2s,background .2s;
+  font-size:.8rem;font-weight:600;color:var(--body);background:var(--bg);
+  border:1px solid var(--line);border-radius:8px;padding:5px 11px;transition:all .2s;
 }
-.pill:hover{border-color:var(--blue);color:var(--blue);background:var(--blue-tint)}
+.pill:hover{color:var(--accent);border-color:var(--accent-line);background:var(--accent-soft)}
+.sk-row.ai{background:linear-gradient(90deg,rgba(181,85,47,.05),rgba(201,138,75,.03))}
+.sk-row.ai .pill{background:#fff;border-color:var(--accent-line);color:var(--accent)}
 
-/* ============================================================
-   EXPERIENCE
-============================================================ */
-.exp-list{display:grid;gap:22px;max-width:900px}
-.exp{padding:30px 32px;position:relative}
+/* experience timeline */
+.timeline{position:relative;display:grid;gap:20px;padding-left:30px}
+.timeline::before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--accent),var(--line) 80%);border-radius:2px}
+.exp{padding:26px 28px;position:relative}
 .exp::before{
-  content:"";position:absolute;left:0;top:26px;bottom:26px;width:3px;border-radius:3px;
-  background:var(--grad-blue);
+  content:"";position:absolute;left:-30px;top:30px;width:18px;height:18px;border-radius:50%;
+  background:#fff;border:4px solid var(--accent);box-shadow:0 0 0 4px var(--bg);
 }
-.exp-head{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;align-items:baseline;margin-bottom:4px}
-.exp-role{font-size:1.18rem;font-weight:700;color:var(--ink)}
-.exp-co{color:var(--blue);font-weight:600;font-size:.94rem}
-.exp-period{
-  font-family:var(--mono);font-size:.76rem;color:var(--faint);white-space:nowrap;
-  background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:5px 13px;
+.exp:not(:first-child)::before{border-color:var(--line-2)}
+.exp-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:8px 16px;margin-bottom:6px}
+.exp-role{font-size:1.15rem;font-weight:800;color:var(--ink);letter-spacing:-.015em}
+.exp-co{font-weight:600;color:var(--accent);font-size:.92rem}
+.exp-period{font-family:var(--mono);font-size:.72rem;color:var(--muted);background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:4px 12px;white-space:nowrap}
+.exp:first-child .exp-period{color:var(--ok);background:#E6F2EC;border-color:#B9DCCB}
+.bullets{list-style:none;margin-top:14px;display:grid;gap:9px}
+.bullets li{position:relative;padding-left:22px;font-size:.93rem;color:var(--body)}
+.bullets li::before{content:"";position:absolute;left:4px;top:10px;width:6px;height:6px;border-radius:2px;background:var(--accent);transform:rotate(45deg)}
+@media(max-width:600px){
+  .timeline{padding-left:22px}.timeline::before{left:5px}
+  .exp{padding:22px 18px}.exp::before{left:-22px;width:14px;height:14px;border-width:3px}
 }
-.bullets{list-style:none;margin-top:14px}
-.bullets li{position:relative;padding-left:24px;margin-bottom:10px;font-size:.94rem;color:var(--body)}
-.bullets li::before{content:"▸";position:absolute;left:4px;color:var(--blue);font-size:.8rem}
-.bullets strong{color:var(--ink);font-weight:600}
 
-/* ============================================================
-   PROJECTS
-============================================================ */
-.proj-grid{display:grid;gap:20px;grid-template-columns:1fr}
-@media(min-width:780px){.proj-grid{grid-template-columns:repeat(2,1fr)}}
-.proj{padding:28px 28px 26px;display:flex;flex-direction:column}
-.proj-top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:10px}
-.proj-name{font-size:1.12rem;font-weight:700;color:var(--ink)}
+/* projects */
+.proj-grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:800px){.proj-grid{grid-template-columns:repeat(2,1fr)}.proj.span2{grid-column:1/-1}}
+.proj{padding:26px;display:flex;flex-direction:column}
+.proj-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:10px}
+.proj-name{font-size:1.12rem;font-weight:800;color:var(--ink);letter-spacing:-.015em;line-height:1.3}
 .badge{
-  flex:none;font-family:var(--mono);font-size:.64rem;font-weight:500;letter-spacing:.1em;
-  text-transform:uppercase;padding:4px 11px;border-radius:99px;
-  color:var(--blue);background:var(--blue-tint);border:1px solid var(--blue-line);
-  white-space:nowrap;
+  flex:none;font-family:var(--mono);font-size:.64rem;font-weight:500;text-transform:uppercase;letter-spacing:.06em;
+  padding:4px 10px;border-radius:99px;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-line);white-space:nowrap;
 }
-.badge.gold{color:#92600A;background:#FDF4E3;border-color:#F0DBB0}
-.proj-desc{font-size:.92rem;color:var(--muted);margin-bottom:14px}
-.proj-desc strong{color:var(--ink);font-weight:600}
-.proj-award{
-  display:flex;gap:10px;align-items:flex-start;font-size:.84rem;color:#92600A;
-  background:#FDF4E3;border:1px solid #F0DBB0;border-radius:9px;
-  padding:10px 14px;margin-bottom:14px;
+.badge.gold{color:var(--gold);background:var(--gold-soft);border-color:var(--gold-line)}
+.proj-desc{font-size:.92rem;color:var(--muted);margin-bottom:16px}
+.proj-award{display:flex;gap:10px;align-items:flex-start;font-size:.86rem;color:var(--gold);background:var(--gold-soft);border:1px solid var(--gold-line);border-radius:10px;padding:10px 14px;margin-bottom:16px}
+.proj-award strong{color:#6E470C}
+.proj-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.proj-tags span{font-family:var(--mono);font-size:.7rem;color:var(--body);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:3px 8px}
+.proj-links{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.proj-link{font-size:.86rem;font-weight:700;color:var(--accent);display:inline-flex;align-items:center;gap:6px}
+.proj-link::after{content:"→";transition:transform .15s}
+.proj-link:hover::after{transform:translateX(3px)}
+.proj.feature{
+  background:var(--side);border-color:var(--side);position:relative;overflow:hidden;
 }
-.proj-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto;padding-top:4px}
-.proj-tags span{
-  font-family:var(--mono);font-size:.7rem;color:var(--muted);
-  background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:3px 9px;
-}
-.proj-links{display:flex;gap:18px;margin-top:16px}
-.proj-link{font-size:.86rem;font-weight:600;color:var(--blue);display:inline-flex;gap:6px;align-items:center;transition:color .2s}
-.proj-link::after{content:"↗";font-size:.85em}
-.proj-link:hover{color:var(--navy)}
+.proj.feature::before{content:"";position:absolute;right:-120px;top:-120px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(201,138,75,.35),transparent 65%);pointer-events:none}
+.proj.feature .proj-name{color:#fff}
+.proj.feature .proj-desc{color:#A8B3C7}
+.proj.feature .proj-desc strong{color:#fff}
+.proj.feature .badge{background:rgba(201,138,75,.2);border-color:rgba(235,207,169,.35);color:#EBCFA9}
+.proj.feature .proj-tags span{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.12);color:#D3DFD8}
+.feat-label{font-family:var(--mono);font-size:.68rem;color:#E3B985;margin-bottom:10px;position:relative}
 
-/* ============================================================
-   CREDENTIALS
-============================================================ */
-.cred-grid{display:grid;gap:18px;grid-template-columns:1fr}
-@media(min-width:820px){.cred-grid{grid-template-columns:repeat(3,1fr)}}
-.cred{padding:26px 28px}
-.cred .c-k{
-  font-family:var(--mono);font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;
-  color:var(--blue);margin-bottom:10px;font-weight:500;
-}
-.cred h3{margin-bottom:4px}
-.cred p{font-size:.88rem;color:var(--muted)}
+/* credentials */
+.cred-grid{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:700px){.cred-grid{grid-template-columns:repeat(3,1fr)}}
+.cred{padding:24px}
+.c-k{font-family:var(--mono);font-size:.68rem;color:var(--accent);text-transform:uppercase;letter-spacing:.08em;margin-bottom:12px;font-weight:500}
+.cred h3{margin-bottom:4px;line-height:1.35}
+.cred h3 + h3{margin-top:6px}
+.cred p{font-size:.88rem;color:var(--muted);margin-top:6px}
 
-/* ============================================================
-   CONTACT — navy band
-============================================================ */
-.contact{
-  background:var(--grad-navy);color:#B9C9E6;position:relative;overflow:hidden;
+/* contact */
+.contact-box{
+  background:var(--side);border-radius:20px;padding:clamp(28px,5vw,56px);color:var(--side-text);position:relative;overflow:hidden;
 }
-.contact::before{
-  content:"";position:absolute;inset:0;
-  background-image:
-    linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
-  background-size:44px 44px;
-  mask-image:radial-gradient(ellipse 75% 90% at 50% 100%, #000 20%, transparent 80%);
-  -webkit-mask-image:radial-gradient(ellipse 75% 90% at 50% 100%, #000 20%, transparent 80%);
-}
-.contact .container{position:relative;z-index:1;text-align:center;max-width:760px}
-.contact .kicker{color:#8AB4FF}
-.contact .kicker::before{background:#8AB4FF}
-.contact h2{color:#fff;font-size:clamp(1.9rem,4vw,2.7rem);margin-bottom:14px}
-.contact .section-sub{color:#B9C9E6;margin:0 auto 38px}
-.contact-cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:34px}
-.contact-meta{
-  font-family:var(--mono);font-size:.78rem;color:#7E93B8;
-  display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;
-}
+.contact-box::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 300px at 100% 0%,rgba(201,138,75,.3),transparent 70%),radial-gradient(400px 260px at 0% 100%,rgba(181,85,47,.25),transparent 70%);pointer-events:none}
+.contact-box > *{position:relative}
+.contact-box .kicker{color:#E3B985}
+.contact-box .kicker::after{background:rgba(235,207,169,.4)}
+.contact-box h2{color:#fff;font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:14px;max-width:640px}
+.contact-box .sec-sub{color:var(--side-text);margin-bottom:30px}
+.contact-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.contact-box .btn{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);color:#fff}
+.contact-box .btn:hover{border-color:#fff;color:#fff;background:rgba(255,255,255,.1)}
+.contact-box .btn-solid{background:#fff;color:var(--ink);border-color:#fff}
+.contact-box .btn-solid:hover{background:#fff;color:var(--accent)}
+.contact-meta{font-family:var(--mono);font-size:.76rem;color:#8FA89E;display:flex;flex-wrap:wrap;gap:8px 24px}
 
-/* ============================================================
-   FOOTER
-============================================================ */
-footer{
-  background:var(--navy);border-top:1px solid rgba(255,255,255,.08);
-  padding:26px 0;text-align:center;
-  font-family:var(--mono);font-size:.76rem;color:#6E84AB;
+footer{padding:28px 0 36px;font-size:.8rem;color:var(--faint);border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+footer a{font-weight:600;color:var(--muted)}
+footer a:hover{color:var(--accent)}
+
+@media(max-width:600px){
+  section{padding:56px 0}
+  .hero-cta .btn,.contact-cta .btn{flex:1 1 100%}
+  .proj{padding:22px 18px}
+  .proj-top{flex-direction:column;gap:8px}
+  .comp{padding:20px}
+  .sk-row{padding:18px}
+  .cred{padding:20px}
 }
 
 /* ============================================================
-   REVEAL
+   "Heritage" overrides — serif headlines, warm paper, forest sidebar
 ============================================================ */
-.reveal{opacity:0;transform:translateY(22px);transition:opacity .65s cubic-bezier(.2,.6,.2,1),transform .65s cubic-bezier(.2,.6,.2,1)}
+body{
+  background-color:var(--bg);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .4 0 0 0 0 .32 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+h1,h2,.pc-name,.exp-role,.proj-name,.cred h3,.comp h3,.kpi .v{font-family:var(--serif);letter-spacing:-.015em}
+h2{font-weight:500;font-size:clamp(1.9rem,3.4vw,2.7rem)}
+.hero h1{font-weight:500;font-size:clamp(2.5rem,5.6vw,4.4rem);line-height:1.04;letter-spacing:-.03em}
+.hero h1 .hl{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--accent);font-style:italic;font-weight:400}
+.pc-name{font-weight:500;font-size:1.55rem}
+.pc-avatar{font-family:var(--serif);font-style:italic;font-weight:500;box-shadow:0 12px 30px -10px rgba(0,0,0,.45),0 0 0 3px rgba(235,207,169,.25)}
+.brand-mark{font-family:var(--serif);font-style:italic;font-weight:500;font-size:.95rem}
+.kpi .v{font-weight:500;font-size:clamp(1.5rem,2.8vw,2rem)}
+.kpi .v em{background:none;-webkit-background-clip:border-box;background-clip:border-box;color:var(--accent);font-style:italic}
+.comp h3{font-weight:600;font-size:1.25rem}
+.comp-icon{border-radius:50%}
+.exp-role{font-weight:500;font-size:1.45rem}
+.proj-name{font-weight:500;font-size:1.4rem;line-height:1.2}
+.cred h3{font-weight:500;font-size:1.22rem}
+.eyebrow{background:transparent;border-color:var(--line-2);color:var(--muted)}
+.kicker{color:var(--accent)}
+.kicker .n{font-family:var(--serif);font-style:italic;font-size:1rem;color:var(--accent-2)}
+.sk-name::before{border-radius:50%}
+.bullets li::before{background:var(--accent-2)}
+.hero::before{opacity:.5}
+.btn-solid{background:var(--side);border-color:var(--side)}
+.btn-solid:hover{background:var(--accent);border-color:var(--accent)}
+.side-hire{color:var(--side);background:#F6F2EA}
+.sidebar::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:28px 28px;
+}
+.side-inner{z-index:1}
+.side-nav a.active::after{background:#E3B985}
+.proj.feature .badge{color:#EBCFA9}
+.exp::before{background:var(--card)}
+.exp:first-child::before{border-color:var(--accent)}
+.timeline::before{background:linear-gradient(var(--accent),var(--line) 80%)}
+footer{background:transparent}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s cubic-bezier(.2,.65,.2,1),transform .6s cubic-bezier(.2,.65,.2,1)}
 .reveal.in{opacity:1;transform:none}
-.reveal[data-delay="1"]{transition-delay:.08s}
-.reveal[data-delay="2"]{transition-delay:.16s}
-.reveal[data-delay="3"]{transition-delay:.24s}
-
+.reveal[data-delay="1"]{transition-delay:.07s}
+.reveal[data-delay="2"]{transition-delay:.14s}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  *,*::before,*::after{animation-duration:.001s !important;transition-duration:.001s !important}
+  *,*::before,*::after{animation-duration:.001s !important;animation-iteration-count:1 !important;transition-duration:.001s !important}
   .reveal{opacity:1;transform:none}
 }
 </style>
 </head>
 <body>
 
-<!-- ================= NAV ================= -->
-<header class="nav on-navy" id="nav">
-  <div class="nav-inner">
-    <a class="brand" href="#top">
-      <span class="brand-mark">PG</span>
-      <span>Pranita Gaikwad</span>
-    </a>
-
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
-      <span></span><span></span><span></span>
-    </button>
-
-    <nav class="nav-links" id="navLinks" aria-label="Primary">
-      <a href="#expertise">Expertise</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-      <a class="nav-hire" href="mailto:pranitagaikwad123@gmail.com">Hire me</a>
-    </nav>
-  </div>
+<!-- ================= MOBILE TOP BAR ================= -->
+<header class="topbar" id="nav">
+  <a class="brand" href="#top"><span class="brand-mark">PG</span><span>Pranita Gaikwad</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="nav-links" id="navLinks" aria-label="Primary">
+    <a href="#expertise">Expertise</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <a class="nav-hire" href="mailto:pranitagaikwad123@gmail.com">Hire me</a>
+  </nav>
 </header>
 
-<main id="top">
+<div class="shell" id="top">
 
-<!-- ================= HERO ================= -->
-<section class="hero" style="scroll-margin-top:0">
-  <div class="container">
-    <div class="hero-grid">
-      <div class="reveal in">
-        <span class="avail"><span class="dot"></span> Available for new opportunities</span>
-        <h1>Senior Fullstack Developer for <span class="hl">enterprise-grade systems</span></h1>
-        <p class="hero-lede">
-          <strong>6 years</strong> of designing, securing and scaling backend platforms in
-          <strong>Laravel, PHP, Python &amp; FastAPI</strong> — for international SaaS,
-          government-recognized platforms and enterprise ERP.
-        </p>
-        <ul class="hero-points">
-          <li>99.9% uptime across all production systems</li>
-          <li>API response times reduced 30–40% via query optimization &amp; indexing</li>
-          <li>JWT, OAuth 2.0 &amp; RBAC security for multi-tenant enterprise applications</li>
-        </ul>
-        <div class="hero-cta">
-          <a href="#projects" class="btn btn-solid">View portfolio →</a>
-          <a href="mailto:pranitagaikwad123@gmail.com" class="btn">Contact me</a>
-        </div>
-      </div>
-
-      <!-- SIGNATURE: enterprise profile card -->
-      <aside class="profile-card reveal in" data-delay="1" aria-label="Professional profile summary">
-        <div class="pc-band"></div>
-        <div class="pc-body">
+<!-- ================= SIDEBAR / PROFILE ================= -->
+<aside class="sidebar" aria-label="Professional profile summary">
+  <div class="side-inner">
+    <div class="side-grid">
+      <div>
+        <div class="pc-head">
           <div class="pc-avatar">PG</div>
-          <div class="pc-name">Pranita Gaikwad</div>
-          <div class="pc-role">Senior Fullstack Developer</div>
-          <div class="pc-loc">Nashik, Maharashtra, India · Open to relocation &amp; remote</div>
-
-          <div class="pc-stats">
-            <div class="pc-stat"><div class="v">6+</div><div class="k">Years</div></div>
-            <div class="pc-stat"><div class="v">99.9%</div><div class="k">Uptime</div></div>
-            <div class="pc-stat"><div class="v">−40%</div><div class="k">Latency</div></div>
-          </div>
-
-          <ul class="pc-checks">
-            <li>Laravel · PHP · Python · FastAPI · MySQL · PostgreSQL</li>
-            <li>Government-grade security — JWT, OAuth 2.0, RBAC</li>
-            <li>Payment, SMS &amp; email gateway integrations</li>
-            <li>Award-winning government platform delivery</li>
-          </ul>
-
-          <div class="pc-foot">
-            <a class="primary" href="mailto:pranitagaikwad123@gmail.com">Email</a>
-            <a class="ghost" href="https://linkedin.com/in/pranita-gaikwad-5434b0197" target="_blank" rel="noopener">LinkedIn</a>
-            <a class="ghost" href="https://github.com/DevPranita" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </div>
-      </aside>
-    </div>
-  </div>
-</section>
-
-<!-- ================= KPI BAND ================= -->
-<div class="kpis">
-  <div class="container">
-    <div class="kpi"><span class="kpi-icon">◷</span><div><div class="v">6+ years</div><div class="k">Fullstack engineering</div></div></div>
-    <div class="kpi"><span class="kpi-icon">▲</span><div><div class="v">99.9% uptime</div><div class="k">Production systems</div></div></div>
-    <div class="kpi"><span class="kpi-icon">⚡</span><div><div class="v">30–40% faster</div><div class="k">API response times</div></div></div>
-    <div class="kpi"><span class="kpi-icon">↓</span><div><div class="v">~20% saved</div><div class="k">Infrastructure cost</div></div></div>
-  </div>
-</div>
-
-<!-- ================= EXPERTISE ================= -->
-<section id="expertise">
-  <div class="container">
-    <span class="kicker">Core expertise</span>
-    <h2>What I bring to an engineering team</h2>
-    <p class="section-sub">Deep backend specialization, proven in production across SaaS, government and enterprise environments.</p>
-
-    <div class="comp-grid">
-      <div class="card comp reveal">
-        <span class="comp-icon">⛁</span>
-        <h3>API Architecture</h3>
-        <p>Scalable RESTful API design handling high-concurrency traffic — documented, versioned, consumed by mobile and third parties.</p>
-      </div>
-      <div class="card comp reveal" data-delay="1">
-        <span class="comp-icon">⚡</span>
-        <h3>Performance Engineering</h3>
-        <p>Query optimization, indexing and caching strategies with measurable 30–40% latency gains and ~20% infra cost reduction.</p>
-      </div>
-      <div class="card comp reveal" data-delay="2">
-        <span class="comp-icon">🛡</span>
-        <h3>Security &amp; Access Control</h3>
-        <p>JWT, OAuth 2.0 and RBAC for multi-tenant systems — audited to government-grade compliance standards.</p>
-      </div>
-      <div class="card comp reveal" data-delay="3">
-        <span class="comp-icon">⇄</span>
-        <h3>Systems Integration</h3>
-        <p>Payment gateways, SMS providers and transactional email wired into fully automated end-to-end workflows.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= SKILLS ================= -->
-<section id="skills" style="padding-top:0">
-  <div class="container">
-    <span class="kicker">Capability matrix</span>
-    <h2>Technical skills</h2>
-    <p class="section-sub">Organized by layer of the stack, exactly as they're used in production.</p>
-
-    <div class="matrix reveal">
-      <div class="mx-row">
-        <div class="mx-name">Languages &amp; Frameworks<span>application layer</span></div>
-        <div class="mx-items">
-          <span class="pill">PHP</span><span class="pill">Laravel</span><span class="pill">Python</span>
-          <span class="pill">FastAPI</span><span class="pill">JavaScript</span><span class="pill">Vue.js</span>
-          <span class="pill">CodeIgniter</span>
-        </div>
-      </div>
-      <div class="mx-row">
-        <div class="mx-name">Databases<span>data layer</span></div>
-        <div class="mx-items">
-          <span class="pill">MySQL</span><span class="pill">PostgreSQL</span>
-          <span class="pill">Query Optimization</span><span class="pill">Indexing</span><span class="pill">Schema Design</span>
-        </div>
-      </div>
-      <div class="mx-row">
-        <div class="mx-name">APIs &amp; Security<span>trust layer</span></div>
-        <div class="mx-items">
-          <span class="pill">RESTful APIs</span><span class="pill">JWT</span><span class="pill">OAuth 2.0</span>
-          <span class="pill">RBAC</span><span class="pill">Payment Gateway APIs</span><span class="pill">SMS / Email APIs</span>
-        </div>
-      </div>
-      <div class="mx-row">
-        <div class="mx-name">DevOps &amp; Cloud<span>infrastructure layer</span></div>
-        <div class="mx-items">
-          <span class="pill">AWS</span><span class="pill">Azure</span><span class="pill">Docker</span>
-          <span class="pill">Nginx</span><span class="pill">Apache</span><span class="pill">Linux</span>
-          <span class="pill">Bash</span><span class="pill">Git</span>
-        </div>
-      </div>
-      <div class="mx-row">
-        <div class="mx-name">Architecture &amp; Delivery<span>practice layer</span></div>
-        <div class="mx-items">
-          <span class="pill">Microservices</span><span class="pill">MVC</span>
-          <span class="pill">Queues / Background Jobs</span><span class="pill">Scalable API Design</span>
-          <span class="pill">Agile / Scrum</span><span class="pill">Jira</span><span class="pill">Postman</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= EXPERIENCE ================= -->
-<section id="experience" style="padding-top:0">
-  <div class="container">
-    <span class="kicker">Career history</span>
-    <h2>Professional experience</h2>
-    <p class="section-sub">Six years of shipping and scaling production systems.</p>
-
-    <div class="exp-list">
-      <div class="card exp reveal">
-        <div class="exp-head">
           <div>
-            <div class="exp-role">Application Developer</div>
-            <div class="exp-co">Encureit System Private Limited</div>
+            <div class="pc-name">Pranita Gaikwad</div>
+            <div class="pc-role">Senior Developer @ Muvi Entertainment</div>
           </div>
-          <span class="exp-period">Jun 2022 — Present</span>
+        </div>
+        <div class="pc-loc">Nashik, Maharashtra, India · Open to relocation &amp; remote</div>
+        <span class="avail"><span class="dot"></span> Available for new opportunities</span>
+        <div class="pc-stats">
+          <div class="pc-stat"><div class="v">6+</div><div class="k">Years</div></div>
+          <div class="pc-stat"><div class="v">99.9%</div><div class="k">Uptime</div></div>
+          <div class="pc-stat"><div class="v">−40%</div><div class="k">Latency</div></div>
+        </div>
+      </div>
+      <ul class="pc-checks">
+        <li>Python · FastAPI · Django · PHP · Laravel · Vue.js</li>
+        <li>LLM &amp; RAG AI agents — GPT-4o, Cohere, prompt engineering</li>
+        <li>Multi-tenant OTT streaming SaaS at scale</li>
+        <li>Secure APIs — JWT, OAuth 2.0, RBAC, rate limiting</li>
+        <li>Award-winning government platform delivery</li>
+      </ul>
+    </div>
+
+    <nav class="side-nav" id="sideNav" aria-label="Sections">
+      <a href="#expertise"><span class="n">01</span>Expertise</a>
+      <a href="#skills"><span class="n">02</span>Skills</a>
+      <a href="#experience"><span class="n">03</span>Experience</a>
+      <a href="#projects"><span class="n">04</span>Projects</a>
+      <a href="#contact"><span class="n">05</span>Contact</a>
+    </nav>
+
+    <div class="pc-foot">
+      <a class="primary" href="mailto:pranitagaikwad123@gmail.com">Email</a>
+      <a href="https://linkedin.com/in/pranita-gaikwad-5434b0197" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/DevPranita" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <a class="side-hire" href="mailto:pranitagaikwad123@gmail.com">Hire me</a>
+  </div>
+</aside>
+
+<!-- ================= CONTENT ================= -->
+<div class="content">
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="reveal in">
+      <span class="eyebrow">Senior Fullstack Developer · Laravel · Python · FastAPI</span>
+      <h1>Senior Fullstack Developer for <span class="hl">enterprise-grade systems</span></h1>
+      <p class="hero-lede">
+        <strong>6+ years</strong> of building scalable web applications and <strong>AI-powered products</strong> with
+        <strong>Python (FastAPI, Django), PHP (Laravel) &amp; Vue.js</strong> — production LLM &amp; RAG agents,
+        multi-tenant OTT streaming SaaS, government-recognized platforms and enterprise ERP.
+      </p>
+      <ul class="hero-points">
+        <li>99.9% uptime across all production systems</li>
+        <li>API response times reduced 30–40% via query optimization &amp; indexing</li>
+        <li>JWT, OAuth 2.0 &amp; RBAC security for multi-tenant enterprise applications</li>
+      </ul>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-solid">View portfolio <span class="arr">→</span></a>
+        <a href="mailto:pranitagaikwad123@gmail.com" class="btn">Contact me</a>
+      </div>
+    </div>
+
+    <div class="kpis reveal" data-delay="1">
+      <div class="kpi"><div class="v">6+ <em>years</em></div><div class="k">Fullstack engineering</div></div>
+      <div class="kpi"><div class="v">99.9% <em>uptime</em></div><div class="k">Production systems</div></div>
+      <div class="kpi"><div class="v">30–40% <em>faster</em></div><div class="k">API response times</div></div>
+      <div class="kpi"><div class="v">~20% <em>saved</em></div><div class="k">Infrastructure cost</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERTISE -->
+<section id="expertise">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker"><span class="n">01</span> Core expertise</div>
+        <h2>What I bring to an engineering team</h2>
+        <p class="sec-sub">Deep backend specialization, proven in production across SaaS, government and enterprise environments.</p>
+      </div>
+    </div>
+    <div class="comp-grid">
+      <div class="card comp reveal"><span class="comp-icon">⛁</span><h3>API Architecture</h3><p>Scalable RESTful API design handling high-concurrency traffic — documented, versioned, consumed by mobile and third parties.</p></div>
+      <div class="card comp reveal" data-delay="1"><span class="comp-icon">⚡</span><h3>Performance Engineering</h3><p>Query optimization, indexing and caching strategies with measurable 30–40% latency gains and ~20% infra cost reduction.</p></div>
+      <div class="card comp reveal"><span class="comp-icon">🛡</span><h3>Security &amp; Access Control</h3><p>JWT, OAuth 2.0 and RBAC for multi-tenant systems — audited to government-grade compliance standards.</p></div>
+      <div class="card comp reveal" data-delay="1"><span class="comp-icon">⇄</span><h3>Systems Integration</h3><p>Payment gateways, SMS providers and transactional email wired into fully automated end-to-end workflows.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker"><span class="n">02</span> Capability matrix</div>
+        <h2>Technical skills</h2>
+        <p class="sec-sub">Organized by layer of the stack, exactly as they're used in production.</p>
+      </div>
+    </div>
+    <div class="skills reveal">
+      <div class="sk-row ai"><div class="sk-name"><span>AI &amp; Generative AI<small>intelligence layer</small></span></div>
+        <div class="pills"><span class="pill">LLM Integration</span><span class="pill">RAG</span><span class="pill">Prompt Engineering</span><span class="pill">AI Agents</span><span class="pill">GPT-4o</span><span class="pill">Cohere</span><span class="pill">Multi-provider LLM Integration</span><span class="pill">AI Evaluation</span></div></div>
+      <div class="sk-row"><div class="sk-name"><span>Backend<small>application layer</small></span></div>
+        <div class="pills"><span class="pill">Python</span><span class="pill">FastAPI</span><span class="pill">Django</span><span class="pill">Django REST Framework</span><span class="pill">PHP</span><span class="pill">Laravel</span><span class="pill">Lumen</span><span class="pill">CodeIgniter</span><span class="pill">REST APIs</span><span class="pill">GraphQL</span><span class="pill">Background Jobs</span><span class="pill">Queues</span></div></div>
+      <div class="sk-row"><div class="sk-name"><span>Frontend<small>presentation layer</small></span></div>
+        <div class="pills"><span class="pill">Vue.js</span><span class="pill">Nuxt.js</span><span class="pill">React</span><span class="pill">JavaScript (ES6+)</span><span class="pill">HTML5</span><span class="pill">CSS3</span></div></div>
+      <div class="sk-row"><div class="sk-name"><span>Databases<small>data layer</small></span></div>
+        <div class="pills"><span class="pill">MySQL</span><span class="pill">PostgreSQL</span><span class="pill">Redis</span><span class="pill">Elasticsearch</span><span class="pill">Databricks</span><span class="pill">PySpark</span><span class="pill">SQL Query Optimization</span><span class="pill">Indexing</span><span class="pill">Schema Design</span></div></div>
+      <div class="sk-row"><div class="sk-name"><span>Cloud &amp; DevOps<small>infrastructure layer</small></span></div>
+        <div class="pills"><span class="pill">AWS</span><span class="pill">Azure</span><span class="pill">Docker</span><span class="pill">CI/CD</span><span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">Linux</span><span class="pill">Nginx</span><span class="pill">Apache</span><span class="pill">Bash</span></div></div>
+      <div class="sk-row"><div class="sk-name"><span>Security &amp; Integrations<small>trust layer</small></span></div>
+        <div class="pills"><span class="pill">JWT</span><span class="pill">OAuth 2.0</span><span class="pill">RBAC</span><span class="pill">API Versioning</span><span class="pill">Rate Limiting</span><span class="pill">CORS</span><span class="pill">Payment Gateway APIs</span><span class="pill">SMS / Email APIs</span></div></div>
+      <div class="sk-row"><div class="sk-name"><span>Practices<small>delivery layer</small></span></div>
+        <div class="pills"><span class="pill">System Design</span><span class="pill">Microservices</span><span class="pill">Multi-tenant SaaS</span><span class="pill">MVC</span><span class="pill">Scalable API Design</span><span class="pill">Code Review</span><span class="pill">Root Cause Analysis</span><span class="pill">Agile</span><span class="pill">Scrum</span><span class="pill">Jira</span><span class="pill">Postman</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker"><span class="n">03</span> Career history</div>
+        <h2>Professional experience</h2>
+        <p class="sec-sub">Six years of shipping and scaling production systems — from enterprise &amp; government platforms to multi-tenant OTT SaaS.</p>
+      </div>
+    </div>
+    <div class="timeline">
+      <article class="card exp reveal">
+        <div class="exp-head">
+          <div><div class="exp-role">Senior Developer</div><div class="exp-co">Muvi Entertainment Pvt. Ltd.</div></div>
+          <span class="exp-period">Sep 2026 — Present</span>
+        </div>
+        <ul class="bullets">
+          <li>Building and scaling <strong>multi-tenant backend services</strong> in <strong>PHP &amp; Laravel</strong> for an OTT / video-streaming SaaS platform serving many customer tenants.</li>
+          <li>Designing tenant-aware REST APIs with strict data isolation, access control and configuration per tenant.</li>
+          <li>Developing <strong>Vue.js</strong> front-end features integrated with Laravel APIs for platform administration and end-user experiences.</li>
+          <li>Contributing to performance, reliability and code quality across shared services through code reviews and production support.</li>
+        </ul>
+      </article>
+      <article class="card exp reveal">
+        <div class="exp-head">
+          <div><div class="exp-role">Application Developer</div><div class="exp-co">Encureit System Private Limited</div></div>
+          <span class="exp-period">Jun 2022 — Aug 2026</span>
         </div>
         <ul class="bullets">
           <li>Architected and deployed scalable RESTful APIs handling high-concurrency production traffic, maintaining <strong>99.9% uptime</strong> across all live systems.</li>
@@ -659,14 +654,10 @@ footer{
           <li>Integrated third-party <strong>payment gateways, SMS providers and transactional email APIs</strong>, enabling fully automated workflows.</li>
           <li>Led code reviews and <strong>mentored junior developers</strong>, reducing production bug rates in an Agile/Scrum environment.</li>
         </ul>
-      </div>
-
-      <div class="card exp reveal">
+      </article>
+      <article class="card exp reveal">
         <div class="exp-head">
-          <div>
-            <div class="exp-role">PHP Developer</div>
-            <div class="exp-co">Aspireweb Informatics</div>
-          </div>
+          <div><div class="exp-role">PHP Developer</div><div class="exp-co">Aspireweb Informatics</div></div>
           <span class="exp-period">Oct 2020 — May 2022</span>
         </div>
         <ul class="bullets">
@@ -675,24 +666,40 @@ footer{
           <li>Developed reusable backend modules and REST endpoints, cutting new-feature development time by <strong>~25%</strong>.</li>
           <li>Debugged and resolved critical production bugs, improving reliability across client-facing applications.</li>
         </ul>
-      </div>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- ================= PROJECTS ================= -->
-<section id="projects" style="padding-top:0">
-  <div class="container">
-    <span class="kicker">Portfolio</span>
-    <h2>Selected projects</h2>
-    <p class="section-sub">International SaaS, an award-winning government platform, and enterprise systems — all in production.</p>
-
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker"><span class="n">04</span> Portfolio</div>
+        <h2>Selected projects</h2>
+        <p class="sec-sub">International SaaS, an award-winning government platform, and enterprise systems — all in production.</p>
+      </div>
+    </div>
     <div class="proj-grid">
-      <article class="card proj reveal">
+      <article class="card proj feature span2 reveal">
+        <div class="feat-label">// current role</div>
         <div class="proj-top">
-          <div class="proj-name">StandWith.me</div>
-          <span class="badge">SaaS · International</span>
+          <div class="proj-name">Muvi — Multi-tenant OTT Streaming Platform</div>
+          <span class="badge">OTT · SaaS</span>
         </div>
+        <p class="proj-desc">
+          Full-stack features in <strong>PHP, Laravel and Vue.js</strong> for a multi-tenant OTT streaming SaaS platform —
+          REST/GraphQL API gateway, content catalogue, media library and admin CMS. Worked on
+          <strong>AI-assisted Smart Metadata</strong> (LLM-generated content metadata in the CMS), a review-after-view
+          feature driven by <strong>Elasticsearch</strong> view and download analytics, and a
+          <strong>Redis read/write split</strong> for read scalability.
+        </p>
+        <div class="proj-tags"><span>PHP</span><span>Laravel</span><span>Vue.js</span><span>GraphQL</span><span>Elasticsearch</span><span>Redis</span><span>LLM</span></div>
+      </article>
+
+      <article class="card proj reveal">
+        <div class="proj-top"><div class="proj-name">StandWith.me</div><span class="badge">SaaS · International</span></div>
         <p class="proj-desc">
           International-scale social platform on a <strong>high-availability Laravel backend</strong> supporting
           thousands of concurrent users — OAuth 2.0 social login, Google Calendar booking, payment &amp; SMS
@@ -703,10 +710,7 @@ footer{
       </article>
 
       <article class="card proj reveal" data-delay="1">
-        <div class="proj-top">
-          <div class="proj-name">Maharashtra Filmcell</div>
-          <span class="badge gold">Government · Awarded</span>
-        </div>
+        <div class="proj-top"><div class="proj-name">Maharashtra Filmcell</div><span class="badge gold">Government · Awarded</span></div>
         <p class="proj-desc">
           Government-recognized platform for customer management, lead tracking and multi-step approval
           workflows — <strong>RBAC, database access controls and security audits</strong> to government-grade
@@ -718,10 +722,7 @@ footer{
       </article>
 
       <article class="card proj reveal">
-        <div class="proj-top">
-          <div class="proj-name">BNPMIPL Enterprise Suite</div>
-          <span class="badge">FastAPI · Enterprise</span>
-        </div>
+        <div class="proj-top"><div class="proj-name">BNPMIPL Enterprise Suite</div><span class="badge">FastAPI · Enterprise</span></div>
         <p class="proj-desc">
           Enterprise <strong>HR, Investment and SCM modules</strong> for a government organization — digitizing
           recruitment, tender archival, investment and vendor-management workflows with <strong>FastAPI, JWT
@@ -731,10 +732,7 @@ footer{
       </article>
 
       <article class="card proj reveal" data-delay="1">
-        <div class="proj-top">
-          <div class="proj-name">Yashada — Enterprise ERP &amp; CMS</div>
-          <span class="badge">Enterprise · Govt</span>
-        </div>
+        <div class="proj-top"><div class="proj-name">Yashada — Enterprise ERP &amp; CMS</div><span class="badge">Enterprise · Govt</span></div>
         <p class="proj-desc">
           CMS and ERP modules powering <strong>multi-department government operations</strong> on a unified
           Laravel platform — role-based access control, online file approval workflows, and a sub-website
@@ -747,11 +745,8 @@ footer{
         </div>
       </article>
 
-      <article class="card proj reveal" style="grid-column:1/-1">
-        <div class="proj-top">
-          <div class="proj-name">Smart Expense Tracking</div>
-          <span class="badge">FastAPI · Cloud</span>
-        </div>
+      <article class="card proj span2 reveal">
+        <div class="proj-top"><div class="proj-name">Smart Expense Tracking</div><span class="badge">FastAPI · Cloud</span></div>
         <p class="proj-desc">
           Expense management platform with <strong>JWT authentication</strong>, income/expense tracking, category
           management and a responsive analytics dashboard — <strong>PDF report generation and real-time financial
@@ -763,47 +758,37 @@ footer{
   </div>
 </section>
 
-<!-- ================= CREDENTIALS ================= -->
-<section id="credentials" style="padding-top:0">
-  <div class="container">
+<!-- CREDENTIALS -->
+<section id="credentials">
+  <div class="wrap">
     <div class="cred-grid">
-      <div class="card cred reveal">
-        <div class="c-k">Education</div>
-        <h3>B.E. — Computer Science</h3>
-        <p>University of Pune</p>
-      </div>
-      <div class="card cred reveal" data-delay="1">
-        <div class="c-k">Recognition</div>
-        <h3>Best Performer of the Year in 2021</h3>
-        <p>Plus Best Application recognition from the CM of Maharashtra</p>
-      </div>
-      <div class="card cred reveal" data-delay="2">
-        <div class="c-k">Certification &amp; Languages</div>
-        <h3>Core Java Certified</h3>
-        <p>English · Hindi · Marathi</p>
-      </div>
+      <div class="card cred reveal"><div class="c-k">Education</div><h3>B.E. — Computer Science</h3><p>University of Pune</p></div>
+      <div class="card cred reveal" data-delay="1"><div class="c-k">Recognition</div><h3>Best Performer of the Year in 2021</h3><p>Plus Best Application recognition from the CM of Maharashtra</p></div>
+      <div class="card cred reveal" data-delay="2"><div class="c-k">Certifications &amp; Languages</div><h3>AWS Cloud Practitioner Essentials (2026)</h3><h3>Core Java Certified</h3><p>English · Hindi · Marathi</p></div>
     </div>
   </div>
 </section>
 
-<!-- ================= CONTACT ================= -->
-<section class="contact" id="contact">
-  <div class="container reveal">
-    <span class="kicker">Contact</span>
-    <h2>Let's discuss your next backend challenge</h2>
-    <p class="section-sub">
-      Open to senior backend roles — Laravel, Python/FastAPI and platform engineering.
-      Full-time or contract, on-site or remote.
-    </p>
-    <div class="contact-cta">
-      <a class="btn btn-solid" href="mailto:pranitagaikwad123@gmail.com">✉ &nbsp;pranitagaikwad123@gmail.com</a>
-      <a class="btn" href="https://linkedin.com/in/pranita-gaikwad-5434b0197" target="_blank" rel="noopener">LinkedIn ↗</a>
-      <a class="btn" href="https://github.com/DevPranita" target="_blank" rel="noopener">GitHub ↗</a>
-    </div>
-    <div class="contact-meta">
-      <span>Nashik, Maharashtra, India</span>
-      <!-- <span>+91&nbsp;77768&nbsp;65238</span> -->
-      <span>Replies within 24h</span>
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <div class="kicker"><span class="n">05</span> Contact</div>
+      <h2>Let's discuss your next backend challenge</h2>
+      <p class="sec-sub">
+        Open to senior backend roles — Laravel, Python/FastAPI and platform engineering.
+        Full-time or contract, on-site or remote.
+      </p>
+      <div class="contact-cta">
+        <a class="btn btn-solid" href="mailto:pranitagaikwad123@gmail.com">✉ &nbsp;pranitagaikwad123@gmail.com</a>
+        <a class="btn" href="https://linkedin.com/in/pranita-gaikwad-5434b0197" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn" href="https://github.com/DevPranita" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+      <div class="contact-meta">
+        <span>Nashik, Maharashtra, India</span>
+        <!-- <span>+91&nbsp;77768&nbsp;65238</span> -->
+        <span>Replies within 24h</span>
+      </div>
     </div>
   </div>
 </section>
@@ -811,76 +796,51 @@ footer{
 </main>
 
 <footer>
-  <div class="container">
-    © <span id="year">2026</span> Pranita Gaikwad · Senior Fullstack Developer · Built with HTML, CSS &amp; JavaScript, Vue.js, Bootstrap
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Pranita Gaikwad · Senior Fullstack Developer · Built with HTML, CSS &amp; JavaScript, Vue.js, Bootstrap</span>
+    <a href="#top">Back to top ↑</a>
   </div>
 </footer>
+</div>
+</div>
 
 <script>
-/* ============================================================
-   NAV: scroll state, mobile toggle, active section
-============================================================ */
 (function(){
-  var nav = document.getElementById('nav');
-  var toggle = document.getElementById('navToggle');
-  var links = document.getElementById('navLinks');
-
-  function onScroll(){ nav.classList.toggle('scrolled', window.scrollY > 24); }
-  window.addEventListener('scroll', onScroll, {passive:true});
-  onScroll();
-
-  toggle.addEventListener('click', function(){
-    var open = links.classList.toggle('open');
-    toggle.classList.toggle('open', open);
-    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  var toggle=document.getElementById('navToggle'),links=document.getElementById('navLinks'),nav=document.getElementById('nav');
+  function close(){links.classList.remove('open');toggle.classList.remove('open');toggle.setAttribute('aria-expanded','false');}
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.classList.toggle('open',open);
+    toggle.setAttribute('aria-expanded',open?'true':'false');
   });
-  links.querySelectorAll('a').forEach(function(a){
-    a.addEventListener('click', function(){
-      links.classList.remove('open');
-      toggle.classList.remove('open');
-      toggle.setAttribute('aria-expanded','false');
-    });
-  });
+  links.querySelectorAll('a').forEach(function(a){a.addEventListener('click',close);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+  document.addEventListener('click',function(e){if(!nav.contains(e.target))close();});
 
-  var sections = ['expertise','skills','experience','projects','contact'];
-  var navAnchors = {};
-  sections.forEach(function(id){
-    var a = links.querySelector('a[href="#'+id+'"]');
-    if(a) navAnchors[id] = a;
-  });
-  var spy = new IntersectionObserver(function(entries){
+  /* active section in sidebar + mobile menu */
+  var ids=['expertise','skills','experience','projects','contact'];
+  var groups=[document.getElementById('sideNav'),links];
+  var spy=new IntersectionObserver(function(entries){
     entries.forEach(function(e){
-      if(e.isIntersecting){
-        Object.keys(navAnchors).forEach(function(k){ navAnchors[k].classList.remove('active'); });
-        var a = navAnchors[e.target.id];
-        if(a) a.classList.add('active');
-      }
+      if(!e.isIntersecting)return;
+      groups.forEach(function(g){
+        g.querySelectorAll('a[href^="#"]').forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id);});
+      });
     });
-  }, {rootMargin:'-40% 0px -55% 0px'});
-  sections.forEach(function(id){
-    var el = document.getElementById(id);
-    if(el) spy.observe(el);
-  });
+  },{rootMargin:'-40% 0px -55% 0px'});
+  ids.forEach(function(id){var el=document.getElementById(id);if(el)spy.observe(el);});
 })();
 
-/* ============================================================
-   SCROLL REVEALS
-============================================================ */
 (function(){
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var els = document.querySelectorAll('.reveal');
-  if(reduced){ els.forEach(function(el){ el.classList.add('in'); }); return; }
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(e){
-      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
-    });
-  }, {threshold:0.1, rootMargin:'0px 0px -5% 0px'});
-  els.forEach(function(el){ io.observe(el); });
+  var els=document.querySelectorAll('.reveal');
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:0.08,rootMargin:'0px 0px -5% 0px'});
+  els.forEach(function(el){io.observe(el);});
 })();
 
-/* footer year */
-document.getElementById('year').textContent = new Date().getFullYear();
+document.getElementById('year').textContent=new Date().getFullYear();
 </script>
-
 </body>
 </html>
